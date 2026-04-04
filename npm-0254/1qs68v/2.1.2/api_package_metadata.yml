@@ -1,0 +1,45 @@
+{
+    "name": "1qs68v",
+    "version": "2.1.2",
+    "description": "1qs68v",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "roberthill99b2"
+    },
+    "license": "ISC",
+    "_id": "1qs68v@2.1.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-WuhnAgrICfPC2oWPodJi9YSUzk4tZV0ZqK45KE8paO38O1aDUks9YYP9Y5iKaIbgL9nl4GoK6j/vqRwidAxXTA==",
+        "shasum": "b491f37c6e724f9ae04441ebddf327f067db7fb6",
+        "tarball": "https://registry.npmjs.org/1qs68v/-/1qs68v-2.1.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 740,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICZwX4yx/UxjLvJUd/dpuYOcrRex0YUy+b93GH81maEFAiAWeX01v+wJ89KzpMNDpTPsMmr7POaqwiZU8mRdfYsEHA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "roberthill99b2",
+        "email": "roberthill99b2@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "roberthill99b2",
+            "email": "roberthill99b2@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1qs68v_2.1.2_1683444489621_0.624453711282428"
+    },
+    "_hasShrinkwrap": false
+}
