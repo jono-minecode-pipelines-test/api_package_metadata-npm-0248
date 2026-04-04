@@ -1,0 +1,63 @@
+{
+    "name": "0b001-bar",
+    "version": "0.0.1",
+    "private": false,
+    "scripts": {
+        "build": "rollup -c",
+        "dev": "rollup -c -w",
+        "start": "sirv public --no-clear",
+        "delete": "rm -fr lib",
+        "copy": "mkdir lib && cp src/Bar.svelte lib/Bar.svelte && cp package.json lib/package.json && cp README.md lib/README.md",
+        "prepub": "npm run delete && npm run copy",
+        "pub": "cd lib && npm publish",
+        "postpub": "npm run delete"
+    },
+    "devDependencies": {
+        "@rollup/plugin-commonjs": "^17.0.0",
+        "@rollup/plugin-node-resolve": "^11.0.0",
+        "rollup": "^2.3.4",
+        "rollup-plugin-css-only": "^3.1.0",
+        "rollup-plugin-livereload": "^2.0.0",
+        "rollup-plugin-svelte": "^7.0.0",
+        "rollup-plugin-terser": "^7.0.0",
+        "svelte": "^3.0.0",
+        "svelte-distill": "^0.0.10"
+    },
+    "dependencies": {
+        "sirv-cli": "^1.0.0"
+    },
+    "description": "",
+    "_id": "0b001-bar@0.0.1",
+    "_nodeVersion": "12.18.0",
+    "_npmVersion": "7.11.2",
+    "dist": {
+        "integrity": "sha512-rmWosamZyabm2pT2Mbhhr1ZiJFquUmJwpup6ECnfG5Ye4InWQUGXWNZITNLj6ckzY5cYu+UzKOxxt/0X2SuuHw==",
+        "shasum": "a85352988cdf240803111c44266e350dd0a41ebb",
+        "tarball": "https://registry.npmjs.org/0b001-bar/-/0b001-bar-0.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 2723,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhLbGSCRA9TVsSAnZWagAAAskP/Rza9gazXNrS7HwT4v/G\nVCyfyTkP6J2KEkjBlw+aHJGIoR6QYIbVCDvkmTe/n1IxqBC0VpP+tzXc094p\nyZ/HUJZesEUnJyoIQWB+h9CDhwaCbfI0mt/xdOxlWeM2+4/zVRSglJ+ovSU5\n31SyY5urYAvUedQnVZMGLxgVa1l5P1Klv4rD/trYaGd7MfwszA2O4Fb/QVbs\n2w1F43lWcgB12vm/4yuh+/qP2BQkTDz66jmLkXmajJsdaEjTfdsFPi9l6XtR\nqILiAc++zAiCxmiCvQuckOvPXepJ3K22Hl/jWaiY7q+vwLADiJlMaFHkvbHY\nNSZ1q1xajMbyUjI8R0ackdLanRtEfeWH8yaRtjhmnS5RCfvMb0iqqYJXTkxL\nfx9VxI94U0HbrI3+2Xh5wOi/Bg6da4f0dzozByd4gr/ZFcD2AZpDy7G7Tv5p\nGgkkcPEP3OvTBGWCBChR1a7fDE7IiWBaegCTfXH6ZvjRkBJs6SVgLVHEF1ew\nsSGxqYkNSkjfWG92gPm3VX4Br8tFyP/etuW5QTsJt7lUroSON2zQv3iyWS0s\nQYK0e55K7GWJM0vEMsarTSLc1sqrlQrOvuSHHy7r5GaY8n0wjX/+JlKY+v2m\nmiumOSGtDengiYZK9eTUmDMaH0sGjVqYTewPj87sw/ohFXww4maLm2fH87Vx\nQ/Ly\r\n=5wvC\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAcdVn1MQFlO4WJaKOjSiR8dqaSiBklQTWgnr3l9P0e/AiEAtWeSdxBdq32B3FmWCKJiOgoZqz6FDVyYdkVTOzgySCg="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "xnought",
+        "email": "bertuccd@oregonstate.edu"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xnought",
+            "email": "bertuccd@oregonstate.edu"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0b001-bar_0.0.1_1630384530110_0.6205864902471723"
+    },
+    "_hasShrinkwrap": false
+}

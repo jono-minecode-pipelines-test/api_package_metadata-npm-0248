@@ -1,0 +1,47 @@
+{
+    "name": "0xgank-tea-advice-pull",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "tea-helper": "^1.2.5",
+        "tea-rug": "^1.0.0"
+    },
+    "_id": "0xgank-tea-advice-pull@1.0.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-KiLTA0sVYzzmq2mnPg0OmQbROTDOLTZ1pAaPljmDh8yEwCLojGtAdzyaztx7026UlY1+toI0bJYR333eESoUug==",
+        "shasum": "718bca736aa203f0e80163d93688f048b8eef251",
+        "tarball": "https://registry.npmjs.org/0xgank-tea-advice-pull/-/0xgank-tea-advice-pull-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 666,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCpI38hA7om0wfBSY2LqB2wpN26iyhmpu3IcOD7uFF2FgIgBCqQe4AqrEn9U00Vfy2GemvH2gBVnilpCbhcjDmLaEQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "tukangngising",
+        "email": "pengisianlita@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "tukangngising",
+            "email": "pengisianlita@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xgank-tea-advice-pull_1.0.0_1714641187626_0.5786678683875623"
+    },
+    "_hasShrinkwrap": false
+}
