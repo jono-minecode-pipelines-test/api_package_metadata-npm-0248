@@ -1,0 +1,121 @@
+{
+    "name": "15v-pmx",
+    "version": "1.6.4",
+    "description": "PM2/Keymetrics advanced API",
+    "main": "index.js",
+    "dependencies": {
+        "debug": "^3",
+        "deep-metrics": "^0.0.1",
+        "json-stringify-safe": "^5.0",
+        "semver": "5.*",
+        "vxx": "^1.2.0"
+    },
+    "devDependencies": {
+        "express": "*",
+        "mocha": "^3",
+        "mongoose": "4.*",
+        "nssocket": "*",
+        "pm2": "*",
+        "pm2-axon": "*",
+        "request": "~2.81",
+        "should": "*"
+    },
+    "scripts": {
+        "test": "DEBUG='axm:*' mocha test/*.mocha.js",
+        "beta": "npm publish --tag next"
+    },
+    "keywords": [
+        "cli",
+        "fault tolerant",
+        "sysadmin",
+        "tools",
+        "pm2",
+        "logs",
+        "log",
+        "json",
+        "express",
+        "hapi",
+        "kraken",
+        "reload",
+        "microservice",
+        "programmatic",
+        "harmony",
+        "node-pm2",
+        "production",
+        "keymetrics",
+        "node.js monitoring",
+        "strong-pm",
+        "deploy",
+        "deployment",
+        "daemon",
+        "supervisor",
+        "nodemon",
+        "pm2.io",
+        "ghost",
+        "ghost production",
+        "monitoring",
+        "process manager",
+        "forever",
+        "profiling",
+        "probes",
+        "process-metrics",
+        "process metrics",
+        "metrics",
+        "custom actions",
+        "forever-monitor",
+        "keep process alive",
+        "process configuration",
+        "clustering",
+        "cluster cli",
+        "cluster",
+        "cron",
+        "devops",
+        "dev ops"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Jiang-Xuan/pmx.git"
+    },
+    "author": {
+        "name": "Jiang-Xuan"
+    },
+    "license": "MIT",
+    "gitHead": "783762704a7bf9456558b5ba784a6aa5bb00b29e",
+    "bugs": {
+        "url": "https://github.com/Jiang-Xuan/pmx/issues"
+    },
+    "homepage": "https://github.com/Jiang-Xuan/pmx#readme",
+    "_id": "15v-pmx@1.6.4",
+    "_npmVersion": "5.6.0",
+    "_nodeVersion": "8.11.1",
+    "_npmUser": {
+        "name": "jiang-xuan",
+        "email": "645762213@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-5bHpgA5x8omQ9VFZmA5zpN8qeGJe5M6J8oJPDNPyaVcAqtOZuPUi4GbiGfJx+lApNwYu45o2aVaQ+b8uA/gs1Q==",
+        "shasum": "d1bcedd7418b9ac99b92e27480090ad6f35f3006",
+        "tarball": "https://registry.npmjs.org/15v-pmx/-/15v-pmx-1.6.4.tgz",
+        "fileCount": 51,
+        "unpackedSize": 155393,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJa1sSQCRA9TVsSAnZWagAA34UP/i+F3jjsO99p9kdwLFmM\nh6OE/hfhNSQimCQfcnM60p0fgD8oGfdx9g5wOUHtCvVCTXFNDgJ+TFcAE3qB\n839Cb+sb9+bjHmThV2oznyAiKun11LoOn6JHfjb2JT1BgRQNiSv5bECjOEzU\nMIxmMI57g1y4thlO+VLB1zvOmmRQQ1cdB5vDFcZvH66LqGdfeEtB5+KVvv4y\nD8oDI5nbfptxhMYKgc6NTVYcWafstT9Sv/jpKmrr2zgqy95NTUu1R979Oekl\nJELXuVoskzCmhMd4djXJbaElnChiCMXDHUpehIn6DveHd3h75Z+4574v6lOE\n3mM4lyUgyIn2yh5+UNHH0zzIAyIYkvnuV3/oGaxPpDrfBKh5t5n3guXYIheU\n/Z9k3iryfgJaXNx2Lmgot5aRuGkF3I2sRMhOeEdq3hfMbUnOBeAqtBcAdZnP\nG8cmA5q5PEUyQLFTxk/M3h68JSTy5sRpCND2v0a2VTRrHELrqzWKlmDNbmUp\nia/aQr0yhXV5x7HzDA05v0qwtj8d3QmHwOx1qfEQYyHXufUs22fVErShgYHx\nSYhgOYk63o/HC4SPkpPnLAFRLriUjDp8OljT2OjxAkhrgKwp6Q4lygrZd6oE\nTu4TkEDrkscwFjjxABbCN/be2QoplR6zjYztXN4fBe1MmzbcCUfW5sXJrdqa\ncjOc\r\n=ju7t\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCfd0nskGMU1SBSzsrD4pvPNsiu9rMNAbiF776xaDXxUgIgEjFw7Wkgb8/yqBTM+PS8VzDAOcUkgmsb8AuXLDuYPq0="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jiang-xuan",
+            "email": "645762213@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/15v-pmx_1.6.4_1524024462689_0.9477678521127524"
+    },
+    "_hasShrinkwrap": false
+}

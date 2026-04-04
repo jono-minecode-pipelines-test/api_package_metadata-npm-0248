@@ -1,0 +1,46 @@
+{
+    "name": "15sep20201",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "15sep20201@1.0.0",
+    "_shasum": "f0801c679e823ae12568aebe3b7f45e7294f6eaa",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.11.3",
+    "_npmUser": {
+        "name": "avnavya",
+        "email": "avnavya@gmail.com"
+    },
+    "dist": {
+        "shasum": "f0801c679e823ae12568aebe3b7f45e7294f6eaa",
+        "tarball": "https://registry.npmjs.org/15sep20201/-/15sep20201-1.0.0.tgz",
+        "integrity": "sha512-3/MEE25hny3uR519vI/0s3H0dooEDbs2z9w51GX3a5GBFbgGvWnIQiNcydNdtA/c3/Uw4U+cTJdUd+7ob7arGQ==",
+        "fileCount": 1,
+        "unpackedSize": 206,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfYFuGCRA9TVsSAnZWagAAtwwP/3GiuwoVJ3jkz9OWqSRe\nAo1SCWGxKDfypopH7Ka51fz7V36nh8sD1YMda4vnAaGBTBv85EyoLwgQVR6t\nkzdFZEkPJ0jbeYOXLGXapaMTEeL8SnxdyQxHEfcCjZ36Nhsde57wndTgOBKP\ncTEqIdogtmR8WCOAQCCxaHO6Y1Yq7HIolO0/QomGAt+jDvyQorTN+ZqazBW9\nqc7OQ9dQ+7tIRR+DdsYNXc+cFslqeQmFngwCebvKOFyVdknGyMr/GmyT86Xr\nYxlSZHt/LnC8t2t4fVBfMft/MuAhlgZp3Ursu3oNZ+7Vup+fvjRMp5FpdpoV\nyW6hF3b2PxhdB6AOVpGJwzskbridD0hYbpgoocauH9ivafg9QopuYK+SPp/P\nRYsRxgx4U6V6iNAQee/wmMvmpYnYe9UJj89esgOwyjh29Jggovit+oUN1wbF\nZI2w8Wh90GYOuYc6j6R1XfgNb9lpNzwwTZKjcZ9UzmaUTFt2WDZ91zs17Ho8\niXaa7GpBe5MTYETTxVUrnaCvQ3wGWsJtQjTEYauZosF8vl7yayAXpC7Ln5Ph\n9ioJ7Dul+uagoA96kzLB2CBrzVwdzOIO2JXnAtX3f6W0W4E3/XGaym7hDowB\ntYJjTxESRn1JDygFvtjixybiw1qsjGUy0t7+/851pJ7wSBDCLo5W4DP0kcYM\nqvPc\r\n=vdLh\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHU2QNrPb2nB4LsuGv0VOm9BUF/LLUTG9pB/JMt/+cHMAiEA3Ul0l5HBs6ZlLFktXoDw8oR6WuPkrcMhqXubJWl7uVg="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "avnavya",
+            "email": "avnavya@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/15sep20201_1.0.0_1600150406245_0.06901182462353539"
+    },
+    "_hasShrinkwrap": false
+}

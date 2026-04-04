@@ -1,0 +1,45 @@
+{
+    "name": "15r6e0",
+    "version": "2.1.6",
+    "description": "15r6e0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "georgewilliams60vj"
+    },
+    "license": "ISC",
+    "_id": "15r6e0@2.1.6",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-TyIOHLlH5irTSopYZoisHYtPRfUp2VQ+y4cy9db+ajgF3b3g/mLLqtTKBZe8BJD84XkDH/kVInD8Jg7TpOZlhg==",
+        "shasum": "69e549bd6065c7a1447859e882c60cde28403c60",
+        "tarball": "https://registry.npmjs.org/15r6e0/-/15r6e0-2.1.6.tgz",
+        "fileCount": 2,
+        "unpackedSize": 856,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIA41p3td/CI8QgMqkCu+UCL3O7mv71r45UY3dtlv6nx5AiBL5QeXTBQ1dYjhfwPczgf5wBGSgCOjh0WvsD3NkWigmA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "georgewilliams60vj",
+        "email": "georgewilliams60vj@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "georgewilliams60vj",
+            "email": "georgewilliams60vj@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/15r6e0_2.1.6_1683410810914_0.0517694511859339"
+    },
+    "_hasShrinkwrap": false
+}
