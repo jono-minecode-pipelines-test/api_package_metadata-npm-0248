@@ -1,0 +1,61 @@
+{
+    "name": "1mb",
+    "version": "0.0.5-dev.1",
+    "description": "1MB of pure dependency",
+    "author": {
+        "name": "dr-js"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dr-js/1mb.git"
+    },
+    "main": "./1mb.js",
+    "engines": {
+        "node": ">=12.13",
+        "npm": ">=6.12"
+    },
+    "sideEffects": false,
+    "_resolved": "",
+    "_integrity": "",
+    "_from": "file:C:/Users/Dr/Documents/GitHub/1mb/1mb-0.0.5-dev.1.tgz",
+    "readme": "# 1mb\n\n[![i:npm]][l:npm]\n[![i:ci]][l:ci]\n[![i:size]][l:size]\n[![i:npm-dev]][l:npm]\n\n1MB of pure dependency\n\n[i:npm]: https://img.shields.io/npm/v/1mb\n[i:npm-dev]: https://img.shields.io/npm/v/1mb/dev\n[l:npm]: https://npm.im/1mb\n[i:ci]: https://img.shields.io/github/workflow/status/dr-js/1mb/ci-test\n[l:ci]: https://github.com/dr-js/1mb/actions?query=workflow:ci-test\n[i:size]: https://packagephobia.now.sh/badge?p=1mb\n[l:size]: https://packagephobia.now.sh/result?p=1mb\n",
+    "readmeFilename": "README.md",
+    "bugs": {
+        "url": "https://github.com/dr-js/1mb/issues"
+    },
+    "homepage": "https://github.com/dr-js/1mb#readme",
+    "_id": "1mb@0.0.5-dev.1",
+    "_nodeVersion": "13.2.0",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-IyJ0A2CqkD1d7HtrEDJyGQTRyCVBrDrMQ0X/boCG2B09GgEaLHIXN2yQG1KGZUjD37ZkyVhVcFThnvCFzaUAvQ==",
+        "shasum": "dc29d871bd2744d155acb42026e972f260371704",
+        "tarball": "https://registry.npmjs.org/1mb/-/1mb-0.0.5-dev.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1050333,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJd8wwMCRA9TVsSAnZWagAAEtUQAKKOIco7TQLXfDANXa6d\nFXnQQEkYl9HFUuThi2tbvYqCXh8ljUKmYhHSqysJ9UTSd07r94M9ikxLKeTX\n3Rp2k+pxf4WeXQT6Fbv067pUiyDMwz2PbjpOuzoKk0bhB6ossZNPQUCReU22\nRWTCa/J28JbycsMgygGqOi9CPMj2kNBWcBvi/c2t7SZzveVU0+dvwECPgKUx\n0DgWwJQnLbyxYXoSjCGS6Vly7pc0qnQ7SzvAwE6J0w6ztRDNIm9issvac2dG\ndff9gkNAi0zXzhI9N/mRYuG6eZ9YBRwxKC14t23o2QbHeuGp4vac4Ny9nBva\nTAK3l+xiua1P1gcNtezc8+13V+OdYNfB77UI61gdQ/8jNbkupHoW8V7saYGd\nmv5I2Zk8wDvHUno2nqUtORfwq+h77yHXfGFGpTU61yGIjC7rCgcvgI1qKJ7Y\n1tqozTGA38cHyo184Erb/ZNAIsNmMG1awCFIW+hA8yNtWWNfNqwwKiABRafz\nAGFX+t90E2X+XgVW4CU7IREd8csfhP5/ShVH96wFdAeq4aPOvynGXH8yuUbt\nVzijY9rOCUKQUtUicz1pagaG9JbaLPLHQK6yChh9pxkavyg+iG2UhD4tyHY/\nlYcAiiamegIVashcRczgpHK1M2clDUqm2gNeY8EmsEr/g2NxdYw/DOMO0Pvw\nFKhF\r\n=tk3z\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDiHYrBmLxrjZmNJyOr2KjP4+vjZQL+VuPHbo/Y1L5kpgIhAIHZxbq6NrlJNRiHmJpS//g5bR/yNGUiM0BIGiUsL2jL"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "email": "dr@dr.run",
+            "name": "dr-js"
+        }
+    ],
+    "_npmUser": {
+        "name": "dr-js",
+        "email": "dr@dr.run"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1mb_0.0.5-dev.1_1576209419880_0.8449850773593692"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,59 @@
+{
+    "name": "1mb",
+    "version": "0.0.4",
+    "description": "1MB of pure dependency",
+    "author": {
+        "name": "dr-js"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dr-js/1mb.git"
+    },
+    "main": "./1mb.js",
+    "engines": {
+        "node": ">=10.15",
+        "npm": ">=6"
+    },
+    "sideEffects": false,
+    "_resolved": "",
+    "_integrity": "",
+    "_from": "file:C:/Users/Dr/Documents/GitHub/1mb/1mb-0.0.4.tgz",
+    "bugs": {
+        "url": "https://github.com/dr-js/1mb/issues"
+    },
+    "homepage": "https://github.com/dr-js/1mb#readme",
+    "_id": "1mb@0.0.4",
+    "_nodeVersion": "12.5.0",
+    "_npmVersion": "6.10.1",
+    "dist": {
+        "integrity": "sha512-0iudHm7gTx7i8G6NNbV7fv8oGsLy/shZNaxIEeOrwGS2rYjSeolL44V9XoJj/i6FaDBH3Pxmx2M3KK+g4IM+Xg==",
+        "shasum": "e3a77bc8d712bd44a140a4f9125f884cb6ea2e93",
+        "tarball": "https://registry.npmjs.org/1mb/-/1mb-0.0.4.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1050291,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdKgY5CRA9TVsSAnZWagAA2/UP/0+g2yoXDzx2ifSNZmUE\n2p6Y48Kv4lfGChpnwWBb8OHyMcG4/LlCv77tvUM5ViNIRUkyF8rWqGMkHCgX\n6N6ZZjkxMz6fQe+YIMqNvxAg155Ci/EA+FxCIGtevw5f6LPohoy6CXQ38nS5\nfHXtcnh+4LyMCcZY0CL9RNqP9uHKiKt+KZISDjjlEPj54iCr0eXuqV5yGSW0\n8Ns1LvPgGBl9gfY7/chMpUqto+NXtZuDzoqAWPZwLTGrYXZN0nZSXiseml+N\nEUKmYKTUoB5v9yLZVKugT6a4szw+Cm9kzQ2e5pFYRpn9OgT/O1/aesO74opC\nntR7mN1mazAnBE+zL0Jk96cShYgEnwyb44OgS/gMkaTGCS7TQRnfh9qjJ/vl\nYVcw0l4RHqv5xzSvRyLoGjRWhI1dNtB76+G7aMhgtV9JaJXEmoQsF5ezl4Dj\n+N3vPyohZvaAOrBNz6z1ljThvUkTBA2gr/FZAO7ygxPJu8kmiFmgrIFNUowc\nOnAatbu2bVi/mBwDjCSelUlnKsLvmNS4qGc0kxIazfzFpK887CHbw8ba2VkN\nY0w8B6U3Ups6yNoogqCpV/CPKAvIXti4ShJ7m0/DWtBUjU+tokTyZiVzywEq\nYGiklYcVAVXVvgIdKMRnu3g6Qc4yMTvNXRlkan+XwuQFBCiKg5OUSnaM7QqV\nLGMa\r\n=utog\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIC2CY8crmqN+Gcfr94MPupnpZeMEsYigk2DdbE4z+Qy+AiA63d0M1Nc73BlQr05mVuNSdlxYSS0kqnQ20JUnW2DIyw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "email": "dr@dr.run",
+            "name": "dr-js"
+        }
+    ],
+    "_npmUser": {
+        "name": "dr-js",
+        "email": "dr@dr.run"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1mb_0.0.4_1563035192616_0.9227637183987047"
+    },
+    "_hasShrinkwrap": false
+}

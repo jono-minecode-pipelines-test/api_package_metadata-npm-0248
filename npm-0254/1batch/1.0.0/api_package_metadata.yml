@@ -1,0 +1,78 @@
+{
+    "name": "1batch",
+    "version": "1.0.0",
+    "description": "Photo-sharing app",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "test": "eslint *.js && eslint */*.js && flow && mocha"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mapmeld/1batch.git"
+    },
+    "author": {
+        "name": "Nick Doiron",
+        "email": "ndoiron@mapmeld.com"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/mapmeld/1batch/issues"
+    },
+    "homepage": "https://github.com/mapmeld/1batch#readme",
+    "dependencies": {
+        "aws-sdk": "^2.2.28",
+        "body-parser": "^1.14.2",
+        "cloudinary": "^1.3.0",
+        "compression": "^1.6.0",
+        "connect-busboy": "0.0.2",
+        "connect-mongo": "^1.1.0",
+        "cookie-parser": "^1.4.0",
+        "crypto": "0.0.3",
+        "csurf": "^1.8.3",
+        "express": "^4.13.3",
+        "express-session": "^1.12.1",
+        "jade": "^1.11.0",
+        "mongoose": "^4.3.4",
+        "multer": "^1.1.0",
+        "multer-s3": "^1.4.1",
+        "passport": "^0.3.2",
+        "passport-google-oauth2": "^0.1.6",
+        "passport-local": "^1.0.0"
+    },
+    "devDependencies": {
+        "chai": "^3.4.1",
+        "eslint-config-standard": "^4.4.0",
+        "eslint-plugin-react": "^3.14.0",
+        "eslint-plugin-standard": "^1.3.1",
+        "mocha": "^2.2.5",
+        "supertest": "^1.1.0"
+    },
+    "gitHead": "268bf0e3946bbbbd0b7ab0bbe8ff89e296e2d734",
+    "_id": "1batch@1.0.0",
+    "_shasum": "09a9ee5dad1b2f176f262785396ef28c73ad100f",
+    "_from": ".",
+    "_npmVersion": "3.5.3",
+    "_nodeVersion": "5.5.0",
+    "_npmUser": {
+        "name": "ndoiron",
+        "email": "nicholas.doiron@asiafoundation.org"
+    },
+    "dist": {
+        "shasum": "09a9ee5dad1b2f176f262785396ef28c73ad100f",
+        "tarball": "https://registry.npmjs.org/1batch/-/1batch-1.0.0.tgz",
+        "integrity": "sha512-gmJJOcq59m7INqLlo7cEmTR6NieSN7av1jofe43BEvn4RmBN0uFpGvEfQ3XAPGbo3msbCsEMYNbdeOgOSz32wQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBPP3TItRz/uywBavI7YLdof9bEKcouGwwSs178LzOr7AiBGS1mdJVE9jeqyOihZ9jmNJRYPfe8mj6s5D0W0inS0eg=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "ndoiron",
+            "email": "nicholas.doiron@asiafoundation.org"
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+{
+    "name": "1gendiff123456",
+    "version": "0.1.0",
+    "description": "<h1>Gendiff</h1> <p><a href=\"https://codeclimate.com/github/drytikov/project-lvl2-s129/maintainability\"><img src=\"https://api.codeclimate.com/v1/badges/37d387105dbc354998e0/maintainability\" /></a>   <a href=\"https://codeclimate.com/github/drytikov/project",
+    "main": "dist/index.js",
+    "bin": {
+        "gendiff": "dist/bin/gendiff.js"
+    },
+    "scripts": {
+        "prepublish": "npm run build",
+        "build": "NODE_ENV=production babel src --out-dir dist --source-maps inline",
+        "test": "jest",
+        "babel-node": "babel-node",
+        "eslint": "eslint"
+    },
+    "jest": {
+        "testEnvironment": "node",
+        "testPathIgnorePatterns": [
+            "node_modules"
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/drytikov/project-lvl2-s129.git"
+    },
+    "author": {
+        "name": "drytikov"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/drytikov/project-lvl2-s129/issues"
+    },
+    "homepage": "https://github.com/drytikov/project-lvl2-s129#readme",
+    "devDependencies": {
+        "babel-cli": "*",
+        "babel-core": "*",
+        "babel-eslint": "*",
+        "babel-preset-env": "*",
+        "babel-preset-stage-0": "*",
+        "eslint": "*",
+        "eslint-config-airbnb-base": "*",
+        "eslint-plugin-import": "*",
+        "jest": "^21.2.1"
+    },
+    "dependencies": {
+        "commander": "^2.11.0",
+        "ini": "^1.3.4",
+        "js-yaml": "^3.10.0",
+        "lodash": "^4.17.4"
+    },
+    "gitHead": "3053ff5a4635b472586c9147fbf98f87fa7c8d23",
+    "_id": "1gendiff123456@0.1.0",
+    "_shasum": "a7c59334bc14962c364e15c3d6150be2b0be24b5",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.11.4",
+    "_npmUser": {
+        "name": "drytikov",
+        "email": "dmitry@rytikovi.com"
+    },
+    "dist": {
+        "shasum": "a7c59334bc14962c364e15c3d6150be2b0be24b5",
+        "tarball": "https://registry.npmjs.org/1gendiff123456/-/1gendiff123456-0.1.0.tgz",
+        "integrity": "sha512-zKUgM/iWj8DRoPvy5NkG+MmW+8QxG0z+4KlX/FwEgLAAL5ovJ2oC4yzoMaQT+UEzI+X2a3/RWYSpzv3aoH5jnw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCBXKp9eMfWNPEgo0bEJGJsdT92xYzA3Sk7vgT37gjWCwIgEMVDqAJuloWcjkh8kh2mKb0vu/hh9Pt2cYHH+SNzB8o="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "drytikov",
+            "email": "dmitry@rytikovi.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1gendiff123456-0.1.0.tgz_1508505911188_0.4975559813901782"
+    }
+}

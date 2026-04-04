@@ -1,0 +1,61 @@
+{
+    "name": "1mb",
+    "version": "0.0.5-dev.0",
+    "description": "1MB of pure dependency",
+    "author": {
+        "name": "dr-js"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dr-js/1mb.git"
+    },
+    "main": "./1mb.js",
+    "engines": {
+        "node": ">=10.16",
+        "npm": ">=6.10"
+    },
+    "sideEffects": false,
+    "_resolved": "",
+    "_integrity": "",
+    "_from": "file:C:/Users/Dr/Documents/GitHub/1mb/1mb-0.0.5-dev.0.tgz",
+    "readme": "# 1mb\n\n[![i:npm]][l:npm]\n[![i:ci]][l:ci]\n[![i:size]][l:size]\n[![i:npm-dev]][l:npm]\n\n1MB of pure dependency\n\n[i:npm]: https://img.shields.io/npm/v/1mb.svg\n[i:npm-dev]: https://img.shields.io/npm/v/1mb/dev.svg\n[l:npm]: https://npm.im/1mb\n[i:ci]: https://img.shields.io/travis/dr-js/1mb/master.svg\n[l:ci]: https://travis-ci.org/dr-js/1mb\n[i:size]: https://packagephobia.now.sh/badge?p=1mb\n[l:size]: https://packagephobia.now.sh/result?p=1mb\n",
+    "readmeFilename": "README.md",
+    "bugs": {
+        "url": "https://github.com/dr-js/1mb/issues"
+    },
+    "homepage": "https://github.com/dr-js/1mb#readme",
+    "_id": "1mb@0.0.5-dev.0",
+    "_nodeVersion": "12.9.1",
+    "_npmVersion": "6.11.3",
+    "dist": {
+        "integrity": "sha512-ki676GwoD43SjsPJQ6SgT09GdzGzLAo1tV2KpZN/1G9DuDS2BGKSccqIxktOwSvHEcAyUY67A1/kOTHfcPIXdw==",
+        "shasum": "48f5addd37ddb48093757c6e66e0727bc0f27332",
+        "tarball": "https://registry.npmjs.org/1mb/-/1mb-0.0.5-dev.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1050300,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdc6pdCRA9TVsSAnZWagAA0FQP/3Mu7CeEEZrBBWDcfRfp\ngIqMDNgGD3wFxNPsUWhkRBHcwSm3rQBkqO2KcgPK5+JZBPmcvYRqg25bV+1L\nDPaB+XQ14CROYbFD3+YRxYR/2ZlWcf/bGvPexzdfqGYXQHYf+JUrVDymLAHX\nXQkPUdM3mMYBXmQKSjXBXKio2kiF7r2LHiDKEYzML11xuu70RZA/iAlgBY7E\nyIM9lz78ztYsEFE232m/+tsVei5STIm5itWyg7qUvQDJELEXPBADAtQVZLTk\n7jU8BBKtDUkxFNF2W7evE/0WolYunYf5Hkf13Uhl7UICPSGrDuXlwkVa8zus\nH91xjRJeExQ+aNGr7kvAwQzWEkz5+O+RoUL8RfAwo6k+OyQkUWPTCP+KCQVv\nlilB0DWDPscQRk8iP6J7Wl8NRLpwZHGWV+f3opYRZVLpEIZzSMBwjjHdLvkA\nN4cRfRfUeythZHyDIcRQUy7giv96BWBrBtSkqVx9bd8q4+zc+g5LuAk0wZyL\nOwjgC2WlMhLk7E5CswooRRU0jEQcWz2SxIq0BSzzwTGCS8Ybu5O0OHkY/Zb2\nWxIMlblxir4s9akkK3kknwjo8hvDItkun0G/9QPEFRK04ve+mEYOdUbwbChI\nurn2qMvuO7lGmCJRqhdgLulSr0muJEC/DWGJKTY6RPACAwY8M3JvcOfAgVgy\n+Tyk\r\n=bzdg\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCSJMQuUKNdR9DRWUVxAhWYp81hBpsXZP2TkZA4bFnsFgIhAMcCcQRt8JqlqsXTPKT4oq2EezLmovO3VCsqSt9c2Vs8"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "email": "dr@dr.run",
+            "name": "dr-js"
+        }
+    ],
+    "_npmUser": {
+        "name": "dr-js",
+        "email": "dr@dr.run"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1mb_0.0.5-dev.0_1567861340760_0.3471817111632276"
+    },
+    "_hasShrinkwrap": false
+}

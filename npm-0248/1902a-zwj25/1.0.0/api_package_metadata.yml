@@ -1,0 +1,45 @@
+{
+    "name": "1902a-zwj25",
+    "version": "1.0.0",
+    "description": "",
+    "main": "myload.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1902a-zwj25@1.0.0",
+    "_nodeVersion": "14.16.1",
+    "_npmVersion": "6.14.12",
+    "dist": {
+        "integrity": "sha512-fW0zWY7VZisi53rcImZ+oy5iZNjMbt5XaXJ/D3wdpSmBmhkcjNqFOMCWnGpX0wWPd5ccmgTb9mAx662IX7I6vw==",
+        "shasum": "cd996a4765a29da7a5c82ef9d0c1e00c8bb4cd92",
+        "tarball": "https://registry.npmjs.org/1902a-zwj25/-/1902a-zwj25-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 665,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJghLSxCRA9TVsSAnZWagAASucP/iMcE9UBeRuMypROnjff\nIUMpjEQi0DNplvXHpkSlS3hZlCyypn9aE24wCV+kS2KYIbNZSl2Oho5rA2HJ\nJIDxF/Sf4JQ+jaE/2S0cTrnBXJE7fZ6TqP68LOQxGqftuPXwWLqDKe2cOP5P\nmsERtAUO5ZuuiR9RbWaEWSw8Tc/VSAivvggWcf+FfuHNKF8OGPJE//G9nblr\nlbxrGV8g0eMfnCsS/54OXwE6o8Vl6L07GHLJx8po911UOtxJat/oT9SooWt9\nIP/CyhpDwX9BTHbuJ0g7EReFg+r9SGI173bbgmMC6Gb1+jaq95cEx+xXwL76\nenuzROOueNBgMmpFPQkMohryL/lz63nVmIr3Gb0yFRqyF+spREpOqHP7pwTA\nZiSQuDRkvVR9WP66POhlL4aBvL1QpTMISjMFR6N4yZcas1JXjkCSNHeJGMQY\nzcMy26Nx2wImQSu38ldOyWktjLmvngNnEvo/Sp/T2w9mUnqM2sgPFeI/YDDU\nQdpkXQ0A4LnBDEaLy8J+5+R2mXBxfsPHI1g38YLl+HsR3t60VW1nuEDh/1rL\nHW8njil0k7p/bm2E8Nbpgq0cojptknvcbYDZ6ee8QDxePqhCihM4QNYjA6ae\n94X2orCfYA4iPSj2VGg8JnNOdIsdFCb9vOvHY4AZzLCkb8t9q5TvIUEatTS9\nI1pB\r\n=210E\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIA9PZNaGPWMx0utLZyVgJuvzO4OwQDFSnTOPoqOboJbDAiEAhBVpxhe68bybbiABzfP64qKtUORjItUCbaWcSF4LpTA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sv7ennowitzki",
+        "email": "172312328@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sv7ennowitzki",
+            "email": "172312328@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1902a-zwj25_1.0.0_1619309745537_0.9569687999186318"
+    },
+    "_hasShrinkwrap": false
+}

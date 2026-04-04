@@ -1,0 +1,56 @@
+{
+    "name": "1mb",
+    "version": "0.0.0",
+    "author": {
+        "name": "dr-js"
+    },
+    "license": "MIT",
+    "description": "1MB of pure dependency",
+    "main": "1mb",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dr-js/1mb.git"
+    },
+    "engines": {
+        "node": ">=8.10",
+        "npm": ">=6"
+    },
+    "sideEffects": false,
+    "bugs": {
+        "url": "https://github.com/dr-js/1mb/issues"
+    },
+    "homepage": "https://github.com/dr-js/1mb#readme",
+    "_id": "1mb@0.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "10.10.0",
+    "_npmUser": {
+        "name": "dr-js",
+        "email": "dr@dr.city"
+    },
+    "dist": {
+        "integrity": "sha512-I3kASvg0ADALX+gsnHkrp6oT7sN+UKx7tYg74U18vz1zC6I0XXdnF5+56r6MygUHPRJDUsJZQoSxY8CM4UXBxg==",
+        "shasum": "9e354e39a3cd8a4cfa57b666510e051c5765753b",
+        "tarball": "https://registry.npmjs.org/1mb/-/1mb-0.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1050177,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbpe/0CRA9TVsSAnZWagAAS2MP/jf+Hp0Q+hpWmOX8cZrS\ntIN7i+Ov9IrYj8yywURqwLPZ8ksJ8ZyKnQaI9nY/M6UHieIdbf8KVUB7HVZS\niyKPM868EXFzZQJpvtHtjrP+O4ZaV2dHb1lOul2dhb31WomioWbROvQoXMVx\nAQepdNLGS9okOZsNxh4Cj1boJVW69BOe2d0h2/iipRClYsrN+4HmDbXqEhk3\nBTIByBDeyuu8wXS74+d5SSLmtkWg3XIIpJAZUWNNK/kVyYv9+4+XwjoDySc/\nKMegRhyKAAPRJeHqwQXqFsraaTNhqhxpn+pmB69AxTe9d5VOnJG8I8RASgA8\nJbzrYpxvF8zuSU5tdKGXfXkyNemVEXmP+h+0rVmDBOGnE6QKrJwYYiSMy2EN\nMX9GvPdwSvEjmSWWpCm40OfI/WlbbS5kaP1gzQ5gq3tTEdvUcBMzPWtaYTCC\ntS1P9/tnwcxmH1N1MQzxC2uhGQB6cAUBg2kvEKVbjlzie94CE/XxqQMxtcnZ\nB+WpndWuIORosuldvcjymt+9E1YshkAgtjslf/wMZ2/dvCli9jz0EE6mNNNy\n+P29uSPlRg9ioGASL06wSKEJiR/o3shjHNJkE53JWpsFqU1CsY0Zn4SYRhBC\nFJc/0/wgAe9UTN/rXiq1Ht8sHCInSUrl7mTe9eHmlFTtz/7h2XcjaTcKUJ/2\n0LHt\r\n=lsNv\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIG5GMY9XEC0wnBOE6lPRn9KZ8XSFVTH4pKo1el43krxCAiEA1D70Xn9X0+4qb3DCrK/myJM5P6cj4IH4pD1HBVfBVzU="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "dr-js",
+            "email": "dr@dr.city"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1mb_0.0.0_1537601523963_0.4626310070049091"
+    },
+    "_hasShrinkwrap": false
+}

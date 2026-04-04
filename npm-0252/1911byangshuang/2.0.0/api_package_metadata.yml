@@ -1,0 +1,45 @@
+{
+    "name": "1911byangshuang",
+    "version": "2.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1911byangshuang@2.0.0",
+    "_nodeVersion": "16.4.2",
+    "_npmVersion": "7.18.1",
+    "dist": {
+        "integrity": "sha512-anb51e0AxPW71z3LgaVGc8hgrnCzBLnf/hJDp6MEt74PmHQWfQ+feCcK3NUCOekuEylzACXjsU9B+Vlz+VjAtQ==",
+        "shasum": "fa141a3c17a8026bd5884e0d9bdfd786d5fd4212",
+        "tarball": "https://registry.npmjs.org/1911byangshuang/-/1911byangshuang-2.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 624,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJh5BXUCRA9TVsSAnZWagAA+NEQAIdTKpi/91O5NL+ZL7TB\nNyf3exAhYykjNAVFLhN0zXaTiP/ht2/1Fpzyh1mPnPMFX8oFv9YA/l6vE2oy\nFhyrxxgUJx2WUpBRBFzTjpdXpYFt8p4UBoxexQKgRIlFYsQpCwIpUD/csYhJ\n4bthnyUddYnxKI8DqjL6bKvID1ByMeH6j5YyDsElAoQQU6NUajBI+1n7nmql\nFVPAuXhyp0qPZK2V70yTWiMl7B7i57zXbW4lLoQp+SQjU6xggcLj4ijskGSG\nizjeaRjAwGIQDi+I3f2KkiOn0FJX3z38Y2NAzMDkuPj78tqGurbEqwsFXE4f\nW6ADciWGy5cINXBhcxvefAiV65yjcnSf5Af63R2g3I32abBRBZ32jyHqbudQ\nfXBG/CJPW9Kh+YpAzkeM6iQ5yFz9rhlTtsxjqcHmzbu/S7luPGImTFnR4FRn\nMD+XuXhPr+kGi7w2ykvBTQm+TECjW1CyK37ovy0KQ/GD0mDCUjvrmQ5F1Sol\nWDE3nFdfCgZvce/Emb7cpzZaq/CBpo5pkeB3bu/UwOImSQViE6AOZ/CypoBl\nPwVZ+BvEkMDgUUVRvU8l+hmjJTie2TuIRslm3ed4A8dtb5bdKIPteBvLZFKf\nvOILUCnO15hxqOBhxoX9y0CuzhNCeLP88nZza3UqCsjqUjiFclpyh0kdAF9M\nXPQ9\r\n=EHof\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD4A42zAaUbJIADk4OPjBCM0gUoWQiPmQGzMznQhPDwBAIgc+NDfTNUJDjxLca9T2NRwah5PrtDnOeiumSItufYmBw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "myyangshuang",
+        "email": "3161464329@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "myyangshuang",
+            "email": "3161464329@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1911byangshuang_2.0.0_1642337747751_0.9556392504987925"
+    },
+    "_hasShrinkwrap": false
+}

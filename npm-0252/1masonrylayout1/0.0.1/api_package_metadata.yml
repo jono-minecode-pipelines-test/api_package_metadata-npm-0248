@@ -1,0 +1,75 @@
+{
+    "name": "1masonrylayout1",
+    "version": "0.0.1",
+    "peerDependencies": {
+        "@angular/common": "^14.0.0",
+        "@angular/core": "^14.0.0"
+    },
+    "dependencies": {
+        "tslib": "^2.3.0"
+    },
+    "module": "fesm2015/layout1.mjs",
+    "es2020": "fesm2020/layout1.mjs",
+    "esm2020": "esm2020/layout1.mjs",
+    "fesm2020": "fesm2020/layout1.mjs",
+    "fesm2015": "fesm2015/layout1.mjs",
+    "typings": "index.d.ts",
+    "exports": {
+        "./package.json": {
+            "default": "./package.json"
+        },
+        ".": {
+            "types": "./index.d.ts",
+            "esm2020": "./esm2020/layout1.mjs",
+            "es2020": "./fesm2020/layout1.mjs",
+            "es2015": "./fesm2015/layout1.mjs",
+            "node": "./fesm2015/layout1.mjs",
+            "default": "./fesm2020/layout1.mjs"
+        }
+    },
+    "sideEffects": false,
+    "description": "This library was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.0.0.",
+    "main": "index.js",
+    "directories": {
+        "lib": "lib"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "gitHead": "98c63c949f74da393bae36260dd5e3a4e8aa9240",
+    "_id": "1masonrylayout1@0.0.1",
+    "_nodeVersion": "16.16.0",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-tksqBk9B9bhGeEY4RxrCMiw+0XCTSCx+gC6+Dm+L3p3MBT1UN2kXah4tfUmn7YOTBuHb2LCbHSmHAxckTvm+JA==",
+        "shasum": "42038840c325f74dd2356aed5e01ea9f17ba5f1f",
+        "tarball": "https://registry.npmjs.org/1masonrylayout1/-/1masonrylayout1-0.0.1.tgz",
+        "fileCount": 16,
+        "unpackedSize": 25271,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDuvY2Nz7AYrMsK3V5xAZ1j1OLjca6/jJkEeXT3538O2wIgCAybuLAelrlICyKL3Rjl2aMlgWrkAsc1G3laaAOO4tw="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi3ZBmACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqYKBAAixA7OtTEe4g6FTkhJAzvesddA2cLGFPMCMEggrKMvHM7IUpd\r\nVDflc/Boi3MIvyGXRWPbnvW8ElE/9fN93D8WbYZXmoYWhQY3g99AFmhFk9Kl\r\ntKJQcQ5o4czSH5jnqs/B6a3+N6y0UXuKfEgEHf6JYdQGMMeBQwD+5GGUoBwN\r\nEE45S6fNrumGE10NtHlfJaEKoDYdTZxxEKgDv56s98Fw42GNFY+Rgs8bU+Dg\r\ngGLhoy4bPZ/JhAjzhysaxBou+Q8PqYvvmbkhMtuevRSA3tvHtWWfismpHRjX\r\nx5j86Zx8KRLhbzT9umwq1JpCMc3vCdq181shRdJQqEFTgBlBd8zeMWS+z92w\r\nSwXTJdmOFrYm+WKqUfqwRqdAsiItTGuJ/zAAM1QbK6wxTKnS9Vfz/nfb09pA\r\nb74NI7n+ObwcCx5d8iUZtJmYcJjeIIdwkL6y2kLMneS+cegh09Pj7XexWDu+\r\nTsnZkIfNBBHujwJRf55S7zcmwEH5zw8n2ungnPjuGTr1YqvhErzSztC33RaN\r\neg0KEAYZNAXImeh/FWS/d5ghbP4jZsAQaAPo8zyaAn4xH0v/TLqPvypqE34K\r\nlYM7MU/nhmXlivEvs3CD/vgTvL4l98YyQOjScYlkPxwwq8SdxdZY/vpQsrjw\r\nb8V+2PPnYoYt1N4tyMfiBSHq/31eEnVlcgg=\r\n=x0cW\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "kareem18018",
+        "email": "Kareem18018@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "kareem18018",
+            "email": "Kareem18018@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1masonrylayout1_0.0.1_1658687590054_0.2778439554369616"
+    },
+    "_hasShrinkwrap": false
+}
