@@ -1,0 +1,45 @@
+{
+    "name": "11.11rk_yjw",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "11.11rk_yjw@1.0.0",
+    "_nodeVersion": "16.16.0",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-lYmwEX6iJVbrv9A0zyNHtSvNZvmLeXr12nwLbyB3fBf7sgPp8+TROg7ioMGib3kEe9IWuM4yY1PmH0z5UfvsRA==",
+        "shasum": "cd93adcc0dc1208b3883c05b109e7690396e6658",
+        "tarball": "https://registry.npmjs.org/11.11rk_yjw/-/11.11rk_yjw-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 479,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD6oAGMZroSzs6ygvbQmAbmASCyhWIuQFv4XcYercmAHwIhANR9Bys92QMxI9z+hh1VdcoX+9E9lSjN7ARIEHncr2zk"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjbZpOACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmomtQ//Vwx6S2D9+rhA0pOyOyahSWrR9tzoXi+5iUy0kqPEhqh8iuL9\r\nbWuvCXkgHeMVXhzzYh4sDLF9VKpdYrZfXB0etKglc+VUojUxSQcYfTu35r5s\r\n2KZT3/g5TFqhdM7DxZd5CdtaOTRURiDJNxVx8J75be6HnrdUoe1m5tj8Y2We\r\n5PPvP5A28iRUhdsH4LTjyBY8xfF0DrNU776/KhdxVWo+I43cHk+C14dvhccD\r\nNTec67Ym3FzP4Fit0wfao9ufV+tRCcAC/Z/amtO3VvqXJUfGperFdtc4Jngd\r\nln7OAA84ar9AaAtxZHX2dYCWyM1fopS+EUxghI2GYQr2eMXR425h4vMyIcMA\r\nZnU1zZCW9HvpW0GlXAXXS93Z4relEZrBHYw6tDMgrUUiyXv/JGy90PYh9mGL\r\njWVMXmFdJSfpeoCWxjP8DuGhBAOBduZlGsyItbL9gjOQ6sjfba2Oj1+FGwGb\r\nAIPkp1UxoxHE0C0JOo235x0n2dBdYDPIlI7tMQlVTUOuTpWmIrXFVhVbZjiO\r\nzOTpH9dvDPeCn89DpPwVa+qg9O0Arx0QmjgUiUWjq2IAo2IUt6ubRpjazM8A\r\n9qoWDVi+EvmcFzQ7ER6g2/VmIh/foymihX2X/VxJ9dEs3c+OfCOczKsiGedG\r\nf4zvMOjbLQ7r5BCf9cjQ7pOAmqd/CO9Ar2k=\r\n=ussc\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "yuanjunwei",
+        "email": "2116093782@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "yuanjunwei",
+            "email": "2116093782@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.11rk_yjw_1.0.0_1668127310584_0.27534532370762"
+    },
+    "_hasShrinkwrap": false
+}

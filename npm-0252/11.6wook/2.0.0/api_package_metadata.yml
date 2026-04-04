@@ -1,0 +1,39 @@
+{
+    "name": "11.6wook",
+    "version": "2.0.0",
+    "description": "",
+    "main": "main.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "11.6wook@2.0.0",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "8.4.0",
+    "_npmUser": {
+        "name": "jiaxin0119",
+        "email": "18210636520@163.com"
+    },
+    "dist": {
+        "integrity": "sha512-m7prSRJ/V5hSJ35InoQPRXBuq85BSIXftA48dU0h9uu4uPGu/LdHZjnCaauzFwSSEHt2rNJVrAteE+BifhKwPw==",
+        "shasum": "f84d8cd396b0248b58249faf0ec87dff8d79eacd",
+        "tarball": "https://registry.npmjs.org/11.6wook/-/11.6wook-2.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFIdQ2NFDwQbGYzeEykZxt3pJDWSy2BCEWwuC/BqIBW6AiEAnhA4t9M9SavPHWk77TLopsP2lcJ3TjWgXXSN1D4qD0M="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jiaxin0119",
+            "email": "18210636520@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.6wook-2.0.0.tgz_1509961624614_0.7991007468663156"
+    }
+}

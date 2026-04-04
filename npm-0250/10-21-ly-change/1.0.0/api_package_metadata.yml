@@ -1,0 +1,45 @@
+{
+    "name": "10-21-ly-change",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10-21-ly-change@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-+fkV9t1MkU49Fzl5NutdnY/5ewxdCDWjqasU9e0tMOELeZqbonK7zdVJO+oGCNtHzjLorqe0irFtiJLdBHm+KQ==",
+        "shasum": "9b21209f0b0ab32e0c81138849bb1c1a1487513a",
+        "tarball": "https://registry.npmjs.org/10-21-ly-change/-/10-21-ly-change-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 520,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfkC6KCRA9TVsSAnZWagAAulYP/1Ka9QWoJaBnaEzEcyWc\nqbnZ1AbpJ7beLCdla0XnPSkQ3MnMR9fynVLcjpcZ2Cf+Tzn4wISmHk5BpeKK\n+IVsJwqm1hx9w1g1z/N+jxyc91zGJ1IW/6gquHVfNsEZmTw4HpUVpxZvu4fK\nmsTifL3Vka7z/8rQOgX8UmcRmSjT8X+G33nMvK23fygeYrffdBIKPoVX3LHT\nzRKfCPmzxewVQs0ClMVtWp62gsCknIzxrFIfqdR1CcHeRVYI3qQIbc/cy2ph\nM3PJJF2/qxlvfZSWmmgXa/4IPyORHlC+SIJYhULfoZVVzWRDajqrUN0vweb1\n3+TpL1GPGjl9eX7J525liq22JSa0GyE6+YC4yZLiYUOEkzBtQ1+28WuEJZqv\nzbOK4kzh09HeqPmqDdiAeBlh4Dzv695Nb60OiPpEgNBoYYcyoPyBkx0PhWqI\nGxnuYJC7E4WB8Bmw3UrXdLm4irMVyL5fkRVQKKYIomORWR+cg6b9ngSRGNUc\nukHdVjK2M+d4Ek8naO2dxvVB1vLAKLDMQhgrEKw1emZ/9xU9NYCtzyhHWr1C\nJeI0C9WFD3I/OWp7Tk5+bzH98ElXEOMzaY0sQhB2dRraRQ22qEXAKuYWu/So\nnzxl9tWRy2TzNH6zxZhV+GUFJZF5kftsrf24QI5TSzU0MiLJYwAOrQSEPmRV\npGQl\r\n=VmqV\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHHY6gQQKmPxKlfR3cJ9kp999d3MwkCUDj2zCnGEb4PBAiADYHpeLc5k9qVWj9Q8eOZ6XDuTg6erB1g18mLUqvwaAQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "qwe896673315",
+            "email": "m15284308939@163.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "qwe896673315",
+        "email": "m15284308939@163.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-21-ly-change_1.0.0_1603284618156_0.5562698848551841"
+    },
+    "_hasShrinkwrap": false
+}

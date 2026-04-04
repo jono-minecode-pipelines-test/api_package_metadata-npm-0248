@@ -1,0 +1,58 @@
+{
+    "name": "123r-adv_game",
+    "version": "1.0.0",
+    "author": {
+        "name": "\"maheen imtiaz\""
+    },
+    "license": "MIT",
+    "_id": "123r-adv_game@1.0.0",
+    "maintainers": [
+        {
+            "name": "maheenimtiaz",
+            "email": "maheenimtiaz536@gmail.com"
+        }
+    ],
+    "bin": {
+        "123r-adv_game": "index.js"
+    },
+    "dist": {
+        "shasum": "b4f6759f947ba5371a7709b6acbbb62a5a242a6b",
+        "tarball": "https://registry.npmjs.org/123r-adv_game/-/123r-adv_game-1.0.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-koJxlEOTQ8B1epGWRLorqH3FBHjfHXNwRh9ZNezqxoERxo+Gv/xZcp3bT6BKQyVl2KKmRT9cR9ax0j/iYFtZNg==",
+        "signatures": [
+            {
+                "sig": "MEUCIFc8do3WZKt+S/KvlGFOD81UcDdvBOVd//diVEWA6eirAiEA+8X1UP5yUWpRTxozOnccH/wMM/MfT3+vQrHakAHDHds=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 17644
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "maheenimtiaz",
+        "email": "maheenimtiaz536@gmail.com"
+    },
+    "_npmVersion": "10.5.0",
+    "directories": {},
+    "_nodeVersion": "20.12.2",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.22"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/123r-adv_game_1.0.0_1717174403232_0.5682640494114184",
+        "host": "s3://npm-registry-packages"
+    }
+}

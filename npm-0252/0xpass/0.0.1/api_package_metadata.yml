@@ -1,0 +1,86 @@
+{
+    "name": "0xpass",
+    "version": "0.0.1",
+    "main": "build/index.js",
+    "description": "Connect and authenticate with wallets",
+    "module": "build/index.es.js",
+    "types": "build/index.d.ts",
+    "scripts": {
+        "start": "rollup --config rollup.config.dev.js -w",
+        "dev": "rollup --config rollup.config.dev.js -w",
+        "build": "rollup --config rollup.config.prod.js",
+        "lint": "eslint src --ext .ts"
+    },
+    "keywords": [
+        "ens",
+        "react-hook",
+        "blockchain",
+        "hooks",
+        "wallet",
+        "ethereum",
+        "react"
+    ],
+    "dependencies": {
+        "buffer": "^6.0.3",
+        "detect-browser": "^5.3.0",
+        "framer-motion": "^6.3.11",
+        "qrcode": "^1.5.0",
+        "react-transition-state": "^1.1.4",
+        "react-use-measure": "^2.1.1",
+        "siwe": "^1.1.6",
+        "styled-components": "^5.3.5"
+    },
+    "peerDependencies": {
+        "ethers": "^5.6.5",
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0",
+        "wagmi": "^0.6.0"
+    },
+    "devDependencies": {
+        "@types/node": "^16.11.27",
+        "@types/qrcode": "^1.4.2",
+        "@types/react": "^18.0.6",
+        "@types/react-dom": "^18.0.2",
+        "@types/styled-components": "^5.1.25",
+        "typescript": "^4.6.3"
+    },
+    "resolutions": {
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0",
+        "wagmi": "^0.6.0"
+    },
+    "gitHead": "4e5af71a779613fe82949323b33d9ea9a7b2bd29",
+    "_id": "0xpass@0.0.1",
+    "_nodeVersion": "16.13.2",
+    "_npmVersion": "8.1.2",
+    "dist": {
+        "integrity": "sha512-yVOvRZMP0TLVkBAuSDYcXefMjwpZvrZKcvwoaUb+fuLBaiAKXxQ+rbqvJxfYPr3msGg8vu0n9Fsts6Z3Nl+4Ww==",
+        "shasum": "e082d9bc99a61a55964b454cad0a80327bf36cc6",
+        "tarball": "https://registry.npmjs.org/0xpass/-/0xpass-0.0.1.tgz",
+        "fileCount": 131,
+        "unpackedSize": 869936,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCue8VsmPq4UtVXeV/oHFbx2tIQUkl62PEnn99k7wUmzQIgJvurlYxOcjiK8boDtdCbGuoUADUSmRsjkoLd9rOLuP8="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjQhc7ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpPCBAAi76oOCiuM7PJhRtozOZp2EDlXnsCg2DucC2q8uOWC7f2ceOr\r\nSdAEic8DX7kEfQrrR3kZR6irG5WgWBSJSBrTZQCila47MI1nyEBOZ86fY+Rb\r\nD7IvpZ/Y51QhvQTXS9ZzPNHmgQeOCqISv3djC63l3XVArfjsA0Ns/lrwLYLG\r\nJsdzejEBLPPEQzLhPsr3mTnr3hp89h9VfiPJqocbsRLtBh+8x/hwpSZJG1t+\r\nBvP30FomADX66vf3cGdtN7zj/qkGZ/KeiJR95b1N/7m2yWsjRr6ZvNNWFjnv\r\nZUcUUSoJ9Z6yEYUgOmICwbUq8hWH/Oo6HS2vvCFIk+hGsQnxpVP9qVe1gJzw\r\n7AIB2qeo/NQs710EgxjEXDfsiE3p6TR/hsBaUXjVK6JnFFamjxA+KuJ+J2qV\r\n1FKufHx45Ad6aneAGvE5oFejQ3j13uP07LJEisH62EPoGOEkMhDFrhH01eQT\r\nMWuM1hRdg0IHTIYMi32JN79nLGITgS0J2P6zJLZY3BYTIfYeVss1A0Ai25ag\r\nf9WsJcgHkOILqomtKj7ypQtVRwBOA05GS52rOEfPO6lBMtnK+VT58EXEmMVz\r\nQyVZq+f6qsv38wp68xYzBiykGucoLyW9mrzJ/oWN1CkgBIOINkdfctMI5AO1\r\nOfB/yQOov2b5k98r3Byyh7BCbvZNrMxgYjQ=\r\n=jAww\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "kwk236",
+        "email": "kwk236@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kwk236",
+            "email": "kwk236@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xpass_0.0.1_1665275707068_0.2682072745202049"
+    },
+    "_hasShrinkwrap": false
+}

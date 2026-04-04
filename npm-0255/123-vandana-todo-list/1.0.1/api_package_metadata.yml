@@ -1,0 +1,55 @@
+{
+    "name": "123-vandana-todo-list",
+    "version": "1.0.1",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "123-vandana-todo-list": "main"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "123-vandana-todo-list@1.0.1",
+    "gitHead": "60678571174d6f68672cf411c6238021b90c52c0",
+    "_nodeVersion": "21.7.3",
+    "_npmVersion": "10.5.2",
+    "dist": {
+        "integrity": "sha512-TWYVcObm7q5ZIgl36zKseU8CeCfXMDmI+ekRJtQQyu3zY7m9fQ+QMfpCeuIJITcDTXiuBR6hGOf3Rm/bZ+evXw==",
+        "shasum": "971e85d9c633eba80bb2bafbab7479b1296574ee",
+        "tarball": "https://registry.npmjs.org/123-vandana-todo-list/-/123-vandana-todo-list-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 19677,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCqozN510MN4zralujN7HZnsdp7zPnxkFBO2t5FPYVKgwIhAJhGhzP14M/PYhxvDRD+kl/69EYPe6zq1LOeD0n3L0Sl"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "vandu12",
+        "email": "vandanachohan851@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vandu12",
+            "email": "vandanachohan851@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123-vandana-todo-list_1.0.1_1713974648040_0.747664850037143"
+    },
+    "_hasShrinkwrap": false
+}

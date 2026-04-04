@@ -1,0 +1,54 @@
+{
+    "name": "123r-adv_game",
+    "version": "2.0.2",
+    "description": "\"# adventure-game\"",
+    "main": "index.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "123r-adv_game": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "\"maheen imtiaz\""
+    },
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "123r-adv_game@2.0.2",
+    "gitHead": "f60ca1bae947500b013aa78b191021c059a5a08e",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.8.1",
+    "dist": {
+        "integrity": "sha512-gEEeFd+M6Gp1sd2kAg0/m5C47urwsxSU9u/zeI+AFORGqSMTvUVy4xrKd06qV5uVXKQDqLyYUIq8PqWeAsEjIw==",
+        "shasum": "9a93fb300e446972d9c8ccb258d4e0984167f352",
+        "tarball": "https://registry.npmjs.org/123r-adv_game/-/123r-adv_game-2.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 17713,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCnmxlkWzoFEVXWCNBlkVoWe09CNWyqtkt3Z/PriC0CcQIhANyw9oLzC9F4KtzTLMwhgNfc+BrVTYh9tGxZeSKyRoLY"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "maheenimtiaz",
+        "email": "maheenimtiaz536@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123r-adv_game_2.0.2_1719852409668_0.7366205321947923"
+    },
+    "_hasShrinkwrap": false
+}

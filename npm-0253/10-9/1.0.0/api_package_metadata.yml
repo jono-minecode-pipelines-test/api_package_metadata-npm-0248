@@ -1,0 +1,39 @@
+{
+    "name": "10-9",
+    "version": "1.0.0",
+    "description": "",
+    "main": "main.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "10-9@1.0.0",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "8.4.0",
+    "_npmUser": {
+        "name": "newgame",
+        "email": "2730420639@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-7l82YSX06ROZK7X/BySV373sMXwNjKZA2gSV8tY19GO7M0Db1hP3aioLhZjwVd4FHBVXJehyb3zIx468nKbnJg==",
+        "shasum": "3c47be7417a4679362bea39ec84610079324a888",
+        "tarball": "https://registry.npmjs.org/10-9/-/10-9-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCVumxoBXQAH2SYiJcDT+XCJ3M/h5ATI/trU+BMNHnN4QIgVdXlYXkoVzEqbfjDm0D7akLeHMziPz3gSlodBrCFX4Y="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "newgame",
+            "email": "2730420639@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-9-1.0.0.tgz_1507514217543_0.37762254336848855"
+    }
+}

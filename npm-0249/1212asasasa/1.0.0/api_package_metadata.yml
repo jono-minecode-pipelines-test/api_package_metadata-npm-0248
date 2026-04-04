@@ -1,0 +1,63 @@
+{
+    "name": "1212asasasa",
+    "version": "1.0.0",
+    "description": "",
+    "main": "./index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "webpack --watch",
+        "build": "webpack"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "react": "^17.0.1",
+        "webpack": "^5.11.1"
+    },
+    "devDependencies": {
+        "@babel/core": "^7.12.10",
+        "@babel/preset-env": "^7.12.11",
+        "@babel/preset-react": "^7.12.10",
+        "babel-cli": "^6.26.0",
+        "babel-core": "^6.26.3",
+        "babel-loader": "^8.2.2",
+        "babel-plugin-transform-object-rest-spread": "^6.26.0",
+        "babel-plugin-transform-react-jsx": "^6.24.1",
+        "babel-preset-env": "^1.7.0",
+        "extract-text-webpack-plugin": "^3.0.2",
+        "webpack-cli": "^4.3.1"
+    },
+    "_id": "1212asasasa@1.0.0",
+    "_nodeVersion": "12.18.4",
+    "_npmVersion": "6.14.6",
+    "dist": {
+        "integrity": "sha512-n35H+H47NuErJe74V+At7Twxfw+iuOtFbLIPV3n3I0zHKa8hIC/8zfMS70KTcKbz2Rc2M6EUa/XlPMS8jZoXyg==",
+        "shasum": "ce947cb1fd83268b49a3a1db90d1ad61a1438a53",
+        "tarball": "https://registry.npmjs.org/1212asasasa/-/1212asasasa-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 4717,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf9CKgCRA9TVsSAnZWagAA5ooP/1HtPYdmKLtF7cOcmzfZ\nVj+JKI2Ivv4Y/C+J/Wd9EGAfDxzHWbJMeldyOohdyfPiLGDZqP36SibVd1bl\nz/aEP/QXVN33c9Mz13k59Tx+1lkV5s1+uc05IoqTl0IcfuElcsPNtau9+tnW\nQ71QH3VtZxuOHHFE/i6NDq5alaT3E+AcQXQNX9GSdkSHJjAQ8U/Gi2K/FX+0\nwaVqM9KMtyHxPsVSIw/fcUUVIYWuXe1m9om5rbS328Hmn5ZiXloa5SWO9O8a\nkGh2WSUb5agtnG8efTty1aHnJ+vM269Vf8wULypzwszB8Cl7DfyFnjO9KYvG\nLcTJEKwFWVOIB/WI9bmnisJLKHG8gGY5yOOisl6aWzyu/yBqpTWn4lihPuVS\nqoFfKHTUN/3ZQM9DQvMRjG2KN+b09E+rKAzKNcCLDY+WJ9EGPrY0vtRWnGzF\nk1A42t2PmRgobx/pOVCKNRSYl5q8cYKTvap0atpzp0SKgkYd6EXCRiYTQKo8\nhBUc4gyl0nbQaQVMH7hDAVcEHaTajbiwXD4+q0W6fvgf3HF60mXGCqDFxHox\nRPAKZjVRvjcr4wO+x7JLQsx0A7al2EDMFQ/uZbmqwt7AwIhmzghd8QZBXUm8\n03TWJ0SUCOmbc/+9cvZXIA4fGyDBlFN5wX7Y9krdtZ025m4A8ki0vE7QJWLL\nvzrU\r\n=y9LT\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHFkTO7goZbJTCbPtlQGadDtZIsgEtHXEEMIsKiavNFyAiEA/u5BKoaVCvhQopnVilsXmUD6DU4p/uEmL6+ut36dfpc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "buidat9994",
+        "email": "buivandat991998@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "buidat9994",
+            "email": "buivandat991998@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1212asasasa_1.0.0_1609835168107_0.9580597269250077"
+    },
+    "_hasShrinkwrap": false
+}

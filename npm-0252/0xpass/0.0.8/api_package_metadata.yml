@@ -1,0 +1,118 @@
+{
+    "name": "0xpass",
+    "version": "0.0.8",
+    "description": "Rainbowkit + Social Login + Account Abstraction",
+    "type": "module",
+    "exports": {
+        ".": "./dist/index.js",
+        "./styles.css": "./dist/index.css",
+        "./wallets": "./dist/wallets/walletConnectors/index.js"
+    },
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "sideEffects": [
+        "src/css/reset.css.ts"
+    ],
+    "engines": {
+        "node": ">=12.4"
+    },
+    "scripts": {
+        "build": "node build.js",
+        "build:watch": "node build.js --watch",
+        "dev": "pnpm build:watch & pnpm typegen:watch",
+        "prepare": "MINIFY_CSS=true pnpm build",
+        "prebuild": "pnpm typegen",
+        "typecheck": "pnpm tsc --noEmit",
+        "typegen": "tsc --emitDeclarationOnly || true",
+        "typegen:watch": "tsc --emitDeclarationOnly --watch"
+    },
+    "keywords": [
+        "ens",
+        "ethereum",
+        "react",
+        "react-hook",
+        "hooks",
+        "blockchain"
+    ],
+    "author": {
+        "name": "Om Labs"
+    },
+    "license": "MIT",
+    "peerDependencies": {
+        "ethers": ">=5.5.1",
+        "react": ">=17",
+        "react-dom": ">=17",
+        "wagmi": "0.11.x"
+    },
+    "devDependencies": {
+        "@ethersproject/abstract-provider": "^5.5.1",
+        "@ethersproject/providers": "^5.5.1",
+        "@types/qrcode": "^1.4.2",
+        "@vanilla-extract/css-utils": "0.1.2",
+        "@vanilla-extract/private": "^1.0.3",
+        "autoprefixer": "^10.4.0",
+        "ethers": "^5.0.0",
+        "nock": "^13.2.4",
+        "postcss": "^8.4.4",
+        "react": "^18.1.0",
+        "vitest": "^0.5.0"
+    },
+    "dependencies": {
+        "@solana/web3.js": "^1.73.2",
+        "@vanilla-extract/css": "1.9.1",
+        "@vanilla-extract/dynamic": "2.0.2",
+        "@vanilla-extract/sprinkles": "1.5.0",
+        "@web3auth/base": "^4.0.0",
+        "@web3auth/core": "^4.0.0",
+        "@web3auth/openlogin-adapter": "^4.0.0",
+        "alchemy-sdk": "^2.4.2",
+        "clsx": "1.1.1",
+        "firebase": "^9.17.1",
+        "qrcode": "1.5.0",
+        "react-remove-scroll": "2.5.4",
+        "siwe": "1.1.6"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/0xpass/0xpass.git",
+        "directory": "packages/0xpass"
+    },
+    "gitHead": "6998e03265c21e2df975e1e5e402cbab38ca3667",
+    "bugs": {
+        "url": "https://github.com/0xpass/0xpass/issues"
+    },
+    "homepage": "https://github.com/0xpass/0xpass#readme",
+    "_id": "0xpass@0.0.8",
+    "_nodeVersion": "16.19.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-4xQJzqSXvNHVhlnAXWSMy0h8DHeVkp9Hw4G6fYeg4fORW7DbY9I60aQAPsjTOTRln2XvH7HJ8ZZK/BvSO91iyA==",
+        "shasum": "08e8159c48974b35dfa1258d84bfbcf07f22e42f",
+        "tarball": "https://registry.npmjs.org/0xpass/-/0xpass-0.0.8.tgz",
+        "fileCount": 237,
+        "unpackedSize": 957711,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDfNHLAqQc92Qvk3Ohp1KtlW74cHNhpRP/PzJ9UP/0ekwIgLsMlMXNjnu2S5Kbc4PHDdKQc0h7U6xhHGnFNXhxxu0M="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJj8qLAACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqveA/+OaZD4Xn7j/VIVAcZHfwKL1/QZ5AzFrG0tzV82tAk1O79ChLd\r\nRauxORGDiWzjUZk/lsqZozdXN4t6AU8N1OQVE9WLObBax4Wu43Z7/gYT1hbe\r\nAwJJDyzupcawyQEtUfey2LkQI+O2fZDDOFvACUidy0YNzD0H4zaduBj9BQEM\r\n9MINVpySKZ7zxSFOTpI73Cxkj7Sc3jcp9lIvKJws/hj5H8kfEg/eSEk0I/Ef\r\nsCAzvAt9a/3yStCm3sl0H/eRHx7+0Y8qV6w/+6y1qs+sqXYGPvlM1WA6tvcw\r\n9TU634a6FwIiZ2W0dKyhWCk4N6MJZzMfACTxEUVWdr7au4LYDCi8pxRadx5v\r\ni0Au8ZYvcJM5toCKgsPKmNbus9gA0BM1EUdxlapPCPtdVvJcv2RT2AxPtZsw\r\n27ZbfCeMbPGlmaz7/LLMURTQGgNpjZKDIrm7b23jhwPEBqOInMXZSv0Kshz6\r\nApiLxCbLvFEr6Cx3CNRacYMPhHOC+fHjfQPQDcErwaze0bYPxy3xZHLm/olf\r\n4JCdaNIaRSc1+NNFV1yFPLUCx1mBOovkXNbLaafKcgQh7ZwqfS9JQkCmeX1E\r\nJHcUkTqmk7YmMN0m4Utn09RrhpJYQak5NHl0GUV+iUd0x82mTrIfGilmzQX+\r\nCkT7zR0Wfd9Squ5cosJ3NSBwa8DDy/I6E18=\r\n=WiKo\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "kwk236",
+        "email": "kwk236@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kwk236",
+            "email": "kwk236@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xpass_0.0.8_1676845760488_0.08827662147558568"
+    },
+    "_hasShrinkwrap": false
+}

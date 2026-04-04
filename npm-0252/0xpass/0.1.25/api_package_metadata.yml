@@ -1,0 +1,122 @@
+{
+    "name": "0xpass",
+    "version": "0.1.25",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        },
+        "./wallets": {
+            "types": "./dist/wallets.d.ts",
+            "default": "./dist/wallets.js"
+        },
+        "./styles.css": "./dist/index.css"
+    },
+    "peerDependencies": {
+        "react": ">=17",
+        "react-dom": ">=17",
+        "typescript": ">=5.0.4",
+        "viem": "~0.3.35",
+        "wagmi": "^1.3.9"
+    },
+    "dependencies": {
+        "@0xpass/magic-connector": "0.0.7",
+        "@radix-ui/react-dialog": "^1.0.2",
+        "@radix-ui/react-dropdown-menu": "^2.0.1",
+        "@radix-ui/react-label": "^2.0.0",
+        "@radix-ui/react-slot": "^1.0.1",
+        "@radix-ui/react-tabs": "^1.0.2",
+        "axios": "^1.4.0",
+        "class-variance-authority": "^0.6.0",
+        "clsx": "^1.2.1",
+        "focus-trap-react": "^10.1.1",
+        "framer-motion": "^10.12.7",
+        "lucide-react": "^0.204.0",
+        "qrcode": "^1.5.3",
+        "siwe": "1.1.6",
+        "viem": "~0.3.35",
+        "@0xpass/core": "0.1.3"
+    },
+    "devDependencies": {
+        "@rollup/plugin-node-resolve": "^13.1.1",
+        "@rollup/plugin-typescript": "^11.1.0",
+        "@rollup/plugin-url": "^8.0.1",
+        "@svgr/rollup": "^8.0.1",
+        "@swc/core": "^1.3.36",
+        "@tailwindcss/typography": "^0.5.9",
+        "@types/qrcode": "^1.5.1",
+        "@types/react": "18.2.15",
+        "postcss": "^8.4.23",
+        "postcss-import": "^15.1.0",
+        "postcss-prefixer": "^3.0.0",
+        "react": "18.2.0",
+        "react-dom": "18.2.0",
+        "rimraf": "~5.0.0",
+        "rollup": "^3.21.3",
+        "rollup-plugin-peer-deps-external": "^2.2.4",
+        "rollup-plugin-postcss": "^4.0.2",
+        "tailwind-merge": "^1.12.0",
+        "tailwindcss": "^3.3.1",
+        "tailwindcss-animate": "^1.0.5",
+        "typescript": "^5.0.4",
+        "viem": "~0.3.35",
+        "wagmi": "^1.3.9",
+        "@0xpass/eslint-config": "0.0.0",
+        "@0xpass/typescript-config": "0.0.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "pnpm run clean && pnpm run compile",
+        "clean": "rimraf ./dist",
+        "dev": "rollup --config rollup.config.js --watch",
+        "compile": "rollup --config rollup.config.js"
+    },
+    "_id": "0xpass@0.1.25",
+    "_integrity": "sha512-zQpD23KVk1eiK3h35uAPKYS1HQy6RN7gq2VQmEuEfXh0BMFyYe3RGPZfM2rzI8QbAqdeq0ksR5ygEyjRQ3uwqQ==",
+    "_resolved": "/private/var/folders/9r/zql26m4x5f14yx2yd0p_blbc0000gn/T/361ffcba880d1d86c9139973eb4ca7d2/0xpass-0.1.25.tgz",
+    "_from": "file:0xpass-0.1.25.tgz",
+    "_nodeVersion": "16.19.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-zQpD23KVk1eiK3h35uAPKYS1HQy6RN7gq2VQmEuEfXh0BMFyYe3RGPZfM2rzI8QbAqdeq0ksR5ygEyjRQ3uwqQ==",
+        "shasum": "0333de7efaecd0f2cc9638217ab5ad6dcc59390c",
+        "tarball": "https://registry.npmjs.org/0xpass/-/0xpass-0.1.25.tgz",
+        "fileCount": 219,
+        "unpackedSize": 1708803,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDah/1PuBBxRYnuN1iNb5LTHJCufRKbZe7rIx1qYrP9cwIhAIV+1Iau5ue5OAfTBpK6P/c0yXLCqjYrQETOFsdIyWfO"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "k-xo",
+        "email": "alkassimk@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kwk236",
+            "email": "kwk236@gmail.com"
+        },
+        {
+            "name": "k-xo",
+            "email": "alkassimk@gmail.com"
+        },
+        {
+            "name": "whatmanathinks",
+            "email": "manasgoel@hotmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xpass_0.1.25_1694860276779_0.6059641578549861"
+    },
+    "_hasShrinkwrap": false
+}
