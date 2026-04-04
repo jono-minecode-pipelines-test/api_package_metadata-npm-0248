@@ -1,0 +1,55 @@
+{
+    "name": "01-a8da2-table-printing.cli",
+    "version": "1.0.2",
+    "description": "This is Table Printing CLI project, user can enter any number table will be printed to that  number ",
+    "main": "table.js",
+    "type": "module",
+    "bin": {
+        "01-a8da2-table-printing.cli": "table.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "\"IB coading school\""
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "01-a8da2-table-printing.cli@1.0.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-iZpXEd8/b252HMcSkPrFrtfsd0NhjUabWFV0wzTsYkecd2ZyNI/1m2El5nf1nO0SLWDPJBipB1qaMsNsjTebyg==",
+        "shasum": "74c07d3bbaaf4e08cce22fd69bfb77826727a744",
+        "tarball": "https://registry.npmjs.org/01-a8da2-table-printing.cli/-/01-a8da2-table-printing.cli-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14935,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD8ZfEpt9A4dsqhbBatHFB0HBA3g6ddzSLmi0NP5aQlnAIhAOlUwOYhwjBToSx1lCLWoFMyD594aazvH9/lVm6PO25d"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mardan873",
+        "email": "alimardan873@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mardan873",
+            "email": "alimardan873@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01-a8da2-table-printing.cli_1.0.2_1716884195138_0.6176790572112802"
+    },
+    "_hasShrinkwrap": false
+}

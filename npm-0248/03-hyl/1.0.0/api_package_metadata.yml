@@ -1,0 +1,49 @@
+{
+    "name": "03-hyl",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "loadsh": "^0.0.4",
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-hyl@1.0.0",
+    "_nodeVersion": "14.15.5",
+    "_npmVersion": "7.7.5",
+    "dist": {
+        "integrity": "sha512-8NX8xnxAhDwe44fXtf9kFZ6RjQgkntqtUjNzAMUcWCvSR2QQe3u8nIkWExoEB8FpWmWIMjpG2LGqE0ZJdlv9HQ==",
+        "shasum": "94bd1cf4c7929b871f8cebaa05a7f7cf57d6ceb9",
+        "tarball": "https://registry.npmjs.org/03-hyl/-/03-hyl-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 412,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgk/xBCRA9TVsSAnZWagAA1swQAIKsGQbw+RQGPv2HQ6PM\nmQeT+6HViQjKdhX7W2bIWe2gwwQkbbgjWduMh6mjcrp6x1bhGZ8aY+OaMPoo\nyW5sgbvRbrTxG6bu2cofgo8NiG4zrYhdXDEOz4maM9vz1a8ele4K7viNsiaZ\nObtfqM7DDM3r99VtEs7hOxG/w/BA0wtfJRKz/U6mp+57nyyKhsCqznaF2SzS\ngbskaqjH8uJONEEYppjOobTsfW7hYyJAsxAywc7cRHUF7MqHjUgYS71DkN9S\nhKW4k0xFk3BJfN65ePKqealrDzdNdOIvI5pItHIyHXK121584qleTJRIU1nb\nmwdvQ2fOfxkNs2HxJCkF+hNWTdr+C2XVJMrR6fZMwRGy2Yco+0aQe0PWdXKo\nAW/0a7NPFdCStg0gcikcYhYjJPl8l6YPleyAd2HCyiTj4vl3LD0vaN2cQCLd\nw23MFL1zB4MFSgeQ3AUhZVFzUOjpPDdtUmepNFClZHT5nZ4SM+PgMdpTV7ec\n0EJe4jPbo+bkCrG9mlKmvZjViZHwPBD8M7Qw0OTBTs/GPtVeZxhL9vu1FmHS\nPqljUFeFRSRmkvt43X4x4zTqUrQwg07zvUObo9+O2Zxou+fFKv5GOHL/hdUu\n+jE1Q+W3ZrMT/F+esE/CIxSqXi0fPe7mk3wnrNnHwcpW6bWu/Zm2+lru0yND\nRFye\r\n=zoK3\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBU11AuM1xOg428gbe9DzrwzFWhjVBKN0s4AVDwhvBQQAiEA6QvCs9myX7zIrxl7/Vx+iD/UYdg8Mp8IEc5qAJSWqoc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hyl-h",
+        "email": "2248289585@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hyl-h",
+            "email": "2248289585@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-hyl_1.0.0_1620311105341_0.9578133572177068"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,56 @@
+{
+    "name": "06-todo-project",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "06-todo-project": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "06-todo-project@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-RP+BBKxD6Ezkn+ZFUVZsnuhIyAfVUtCoJqj4Uho14iXl9wID/qNxUwYL4CXsgYjLpnjGariwV2SeWk0sRG2SBw==",
+        "shasum": "0a54b15a655a77fa14e651fe7f1d81911301699b",
+        "tarball": "https://registry.npmjs.org/06-todo-project/-/06-todo-project-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13964,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCDqthUf4Jsj1PgV4C49SNRuZ071Q3xcKdxOtvygwCBxwIgNhhOf2N5PLw+XFNVGuadtRoKPIu5+b+Mf4yqKzgLNg8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "alishba-j",
+        "email": "alishbainteligent46@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "alishba-j",
+            "email": "alishbainteligent46@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06-todo-project_1.0.0_1712131182251_0.34554194046589237"
+    },
+    "_hasShrinkwrap": false
+}

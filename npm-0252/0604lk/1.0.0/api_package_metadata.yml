@@ -1,0 +1,44 @@
+{
+    "name": "0604lk",
+    "version": "1.0.0",
+    "description": "",
+    "main": "1.js",
+    "scripts": {
+        "server": "node 22.js",
+        "aaa": "nodemon 22.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "0604lk@1.0.0",
+    "_nodeVersion": "18.16.0",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-CNFB+NhnUcfJN10vDtAWSOlxhQx57xBXDexmRv23FGDIhWjTtxMbLHvZhkoF+QMF05Efju6fH8IJNsPs1ntb6A==",
+        "shasum": "eeda25fff391f28c64c7b6274a77cfbc0cf00b00",
+        "tarball": "https://registry.npmjs.org/0604lk/-/0604lk-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 501,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD4yx4Ha25B3WgOZLNqRDCwgOId0ebR7a7CYP2I9E6q3gIgcom6+Zoh1e+NfU06gKPFHvRw8QzUNdCkSPHPqabfMc4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "lzdk",
+        "email": "2363128252@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lzdk",
+            "email": "2363128252@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0604lk_1.0.0_1685361942786_0.70013032291642"
+    },
+    "_hasShrinkwrap": false
+}

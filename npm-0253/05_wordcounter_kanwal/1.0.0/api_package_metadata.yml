@@ -1,0 +1,49 @@
+{
+    "name": "05_wordcounter_kanwal",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "05_wordcounter_kanwal@1.0.0",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-VRz8hyRLKZroyyyKuzgDSQWFBAVEjOfuJCHhF97kO3aV/wDmCS4krJ4PW9H3X3dxJyeCsPsi0iFyakjwFBKhyQ==",
+        "shasum": "bd39c02534feca74f91f5ef717a119f82fe010b8",
+        "tarball": "https://registry.npmjs.org/05_wordcounter_kanwal/-/05_wordcounter_kanwal-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13422,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDQGXxceyrdco9IQK43bEvRMRVlMGH1kkojtTwcYDl4SwIgfv6Ydfm1k6Q+uOVpqmMIgbsbvLZY6ZdhIYpKJnT+avY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kanwal23454",
+        "email": "kanwalshehz64@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kanwal23454",
+            "email": "kanwalshehz64@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05_wordcounter_kanwal_1.0.0_1718822750227_0.19404197574279158"
+    },
+    "_hasShrinkwrap": false
+}

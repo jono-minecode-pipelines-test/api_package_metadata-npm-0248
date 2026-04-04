@@ -1,0 +1,45 @@
+{
+    "name": "01daxie",
+    "version": "1.1.0",
+    "description": "\u8fd9\u4e2a\u662f\u7528\u6765\u8f6c\u6362\u5927\u5199\u7684",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "01daxie@1.1.0",
+    "_nodeVersion": "12.9.1",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-AZ+y1TKlNkenNBvycXoe/ZeP1J5CxHDqJk3rDfItWhBBQigZiPJYp2uBWI5k89qiB8J4gNZX8AGcT6a1COUcdw==",
+        "shasum": "e9783483c77e8d419bff74dc64b5e1d8560d26b5",
+        "tarball": "https://registry.npmjs.org/01daxie/-/01daxie-1.1.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 302,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgo2XaCRA9TVsSAnZWagAAmtkQAKQXqiYdSjHBd4PtxXG7\nwncM97peyDl2Wk66w5XPdqK2XHotRV/xf5iQBdBgiUN82ajYel5OlsEHyLeR\nw8ma2hGFPTW/zMuL+zhBgbHNFnl6XgV4iMTRuGdfNLDoLC29r7aBJHpVXbIs\n+jMuqha3s2TNrzxcF7lJe9PfejUpHYfrlvia//B6adCOTkfwbv/3Wr5dzA1Z\nw3R3f/OTemy7RRKIdYs11y1aKnI2l+TXKTmBN/YoakWv3p9w/IsJ7H8I+v0/\nIGymnTwEM9fnxLGcfyl5Y7FR/oyzK4F4O9T+X+PpwZdF/GMH4c0dwMTy+WMp\npdyvcSh6crjWwRD0Mmi6ZSw7RZl5POQsZv1LQQTvOhoEqhfm9vV5jlDu6yH6\nfYSGoZfKdP2M6PE8TwtbjzHVYfXzk/x9wFZgdP/QU6h/SCHS2dSFLwucyWgO\n1Yh48A0Mk4hQND9a+NYPkUeXDCpjged8CeCNqobx+RiJ31JqsKV2g6CNCadt\nuKoD7+4q1ZJwfMoW0cPJx02cCV4RW19JRqPrabydlG36V5r7mQ5P0mnbNvGV\n+68PxBJYD1i+4XxPYYtCRhqfEFcGfu4bJqlEI1MHOkjm96HSGor0vdNfS91z\nifH2hLLUqt1MLG9XhgpQRkab1lHsR+K9JHEmOrSqivjuYodanhH8r0XJmsqC\nuRGl\r\n=F9G8\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIG0vYeuIVIkgN5t77BIXt0rMgIdY5a9mwjJ5aWr/hJG8AiEAhMGoeY74WgYKLCk7/+Vu/l/LrWLs7Vf+ztlrqdx380M="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "cavy.zhang",
+        "email": "1598504534@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "cavy.zhang",
+            "email": "1598504534@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01daxie_1.1.0_1621321177973_0.5799443182175663"
+    },
+    "_hasShrinkwrap": false
+}

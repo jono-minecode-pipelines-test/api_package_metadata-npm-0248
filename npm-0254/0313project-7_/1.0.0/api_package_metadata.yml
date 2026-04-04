@@ -1,0 +1,55 @@
+{
+    "name": "0313project-7_",
+    "version": "1.0.0",
+    "description": "This project is based up on the student management system",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "0313project-7_": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "date-fns": "^3.6.0",
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0313project-7_@1.0.0",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-+sMtaBmtByHokddPk78m/8HTrNvKjjh5+AD7QqPCn03E/bjAeNuGDy4cuuRvtfYvNw7A/BZWEGc+pqFCp90mBA==",
+        "shasum": "53cebeac1487bf6f071a8ce1ab1ba28ffd0610e8",
+        "tarball": "https://registry.npmjs.org/0313project-7_/-/0313project-7_-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15112,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFZJtQ98sUKg2CcUVbCnp9KucbJ9/DITKKQVLHV1lq3bAiAzNMxf+vUiQxgQQTA2zVvBbE35AvxzDqHkCahT/HWNHw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m.aliasif12",
+        "email": "alisilat125@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m.aliasif12",
+            "email": "alisilat125@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0313project-7__1.0.0_1722506705042_0.010579440257102002"
+    },
+    "_hasShrinkwrap": false
+}

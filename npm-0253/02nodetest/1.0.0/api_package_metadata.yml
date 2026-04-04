@@ -1,0 +1,45 @@
+{
+    "name": "02nodetest",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "02nodetest@1.0.0",
+    "_nodeVersion": "8.11.3",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-3X+FqWmSNh+gdtMP7xDK17BSwYRYSZ5m8a9TiFniFYcPthcUH8JvTTmVHzbdjqEH7EMk6tdnJhv3BKyhX49yhA==",
+        "shasum": "6cce0ffca6ad19c175eb9fc127de245630dcf268",
+        "tarball": "https://registry.npmjs.org/02nodetest/-/02nodetest-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 304,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJe8Xp6CRA9TVsSAnZWagAAI4QP/1IDaK02LxJcHLMTDOy3\nwPDs3v7fOMM7aM2go5tbq0cQnRTPzSc+JgBVOIE278/e0nAh6S4j9Bq4JtsW\nnAHlSNbFINGnCJjzctaCBeHrRyppu5dfI0bvdcBQTHkCCXHcNn4isxXtVOQZ\naUGlBZR8AKGDwT42b3Ctipz12Db0TZyVnzM2iW46/RvpGIrnvaBHXY7G5AY6\n90cWj2InvK3wmptK5fjAzoPCEuI5Og8qAuna4XWS+gmY68zrJ0pMqcDrfEyF\naO6m8LJIgZUhDymsuzUiWKsAj+qPsF/KM1kTaCK2czB6j/S8U02FzVZdROqT\nZL21YKOTMTH82TYDZgGbk2+9l5hrTs4kqpGJHM30//GJheCrWQzN44gvXZdV\nIJy9QpdogQUTsDW6LrkVHZ1CQne6QHD1Fdy53JIGQqUDpeJKUii80txYz3P2\nsz8NtCkX4edFVUnIoJucvJVyFa1F79z7LnOrTmM1lUlQHkNxWfPCpifCjQfi\nRwijyUJsAfdtLLdS2yg31EKdPoWphISNuchthYdqQAj21/A1r34kNb71MgSm\nEW6TBlGS+BInBP4I6ucbZscXa7yzJYB/Q6e07i1yUGgPHTtxUp9XcrvgMw0/\nBmL4bis93DbBUPl5STclDVtJ/S1jw0XwQBA2wwaArdZjokPoLVLnnnRH9OK6\nAtIv\r\n=rxTJ\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAikKIzfd8sQceCnv9YFaXt28lE/koWwZF1aLsmc+H9cAiBMeKYVeJbXdd1hGvAlp6r0eBz+296RVIw/0RofqvKCIQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "kaixuan.wang",
+            "email": "1214108696@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "kaixuan.wang",
+        "email": "1214108696@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02nodetest_1.0.0_1592883834215_0.2762860409203691"
+    },
+    "_hasShrinkwrap": false
+}
