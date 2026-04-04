@@ -1,0 +1,43 @@
+{
+    "name": "149817dcy",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "149817dcy@1.0.0",
+    "_nodeVersion": "22.14.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-o+6gulOtmP9tjctLRNSoUT6kUtwVoqZLmQoSCfJJHqkCmvtP1v4Da0g9JQ+BSeOhiuUvvC0Rq22g2JhKJzPuUA==",
+        "shasum": "5ee853cc2570dc7993e413c6f1df47907f305795",
+        "tarball": "https://registry.npmjs.org/149817dcy/-/149817dcy-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 3087,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIDKxqh5+v7C2I7Jf9EpUdKrDhNATVUqjgFWTHV3Z+9mkAiEA0f8WFk27ELlxWEl/968LTXe3Jx/B7tokrn/KVDLvR2Q="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "149817dcy",
+        "email": "3041518038@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "149817dcy",
+            "email": "3041518038@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/149817dcy_1.0.0_1749721547484_0.10348607922914432"
+    },
+    "_hasShrinkwrap": false
+}

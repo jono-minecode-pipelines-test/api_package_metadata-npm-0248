@@ -1,0 +1,64 @@
+{
+    "name": "1337",
+    "version": "1.0.0",
+    "description": "1337 Converts your text into leet speak",
+    "main": "index.js",
+    "scripts": {
+        "test": "standard && node test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/DiegoRBaquero/node-1337.git"
+    },
+    "keywords": [
+        "1337",
+        "leet",
+        "leetspeak",
+        "l33t"
+    ],
+    "author": {
+        "name": "Diego Rodr\u00edguez Baquero"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/DiegoRBaquero/node-1337/issues"
+    },
+    "homepage": "https://github.com/DiegoRBaquero/node-1337",
+    "devDependencies": {
+        "tape": "^4.5.1"
+    },
+    "bin": {
+        "l33t": "./bin/cmd.js"
+    },
+    "gitHead": "ba8ad1352c18817c4d047be15c95639c6259e4b7",
+    "_id": "1337@1.0.0",
+    "_shasum": "e3859cc19897eafeaa2ab16f19aa9ee5f702f11b",
+    "_from": ".",
+    "_npmVersion": "2.14.12",
+    "_nodeVersion": "4.3.1",
+    "_npmUser": {
+        "name": "diegorbaquero",
+        "email": "diegorbaquero@gmail.com"
+    },
+    "dist": {
+        "shasum": "e3859cc19897eafeaa2ab16f19aa9ee5f702f11b",
+        "tarball": "https://registry.npmjs.org/1337/-/1337-1.0.0.tgz",
+        "integrity": "sha512-6do+peBu581YkaRmvS2HDkerIpZSH80dCtowpx7PO7GzT2oYqz/C0byJtbjlqj3HbFRqBB5XYWM51hnwNDtPHw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIA0YSInITAG9xW/FL53LIgN0Ep8rY/UOIcqTuxGFnKSHAiAGY9fmBm+6y8vz39fn9C6PceoeE99p5gya2ZO3SwTYPA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "diegorbaquero",
+            "email": "diegorbaquero@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1337-1.0.0.tgz_1459573406398_0.47530135745182633"
+    }
+}
