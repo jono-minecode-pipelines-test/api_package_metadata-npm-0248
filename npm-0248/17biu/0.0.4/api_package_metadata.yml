@@ -1,0 +1,45 @@
+{
+    "name": "17biu",
+    "version": "0.0.4",
+    "description": "it is my library for js",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "js"
+    ],
+    "author": {
+        "name": "17biu"
+    },
+    "license": "ISC",
+    "gitHead": "d52f5910c00c643631a00e644338c07fa69daf33",
+    "_id": "17biu@0.0.4",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "6.2.0",
+    "_npmUser": {
+        "name": "17biu",
+        "email": "nnhk001@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-zbfJyzz3AeAsd2YyEDo3XBUUPqdXmNT580BJLjP4v4ILkgcW/vrIOcbzCQMdr+Ax5oRC7BDHSs4vvS9U80bLBg==",
+        "shasum": "0311cdf841547138c8cd7c01d47991d3a572f0c8",
+        "tarball": "https://registry.npmjs.org/17biu/-/17biu-0.0.4.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDJQip0NLYlPKz5Y/Na36ghjO3ZH8uoTwDcIhR95FjYcgIhAMvTDwSxDi7dxMTTUiVPhBtuNjATAoXgkdfoE7f+Gnpy"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "17biu",
+            "email": "nnhk001@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17biu-0.0.4.tgz_1501488293147_0.8967994542326778"
+    }
+}
